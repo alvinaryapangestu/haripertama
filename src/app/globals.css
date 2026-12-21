@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #3b2416;
+  --color-brand: #7a4a28;
+  --color-brand-dark: #54321d;
+  --color-lanyard: #d4af37;
+  --color-lanyard-dark: #b8942a;
+  --color-canvas: #f8f3ea;
+  --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
