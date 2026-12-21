@@ -135,5 +135,5 @@ describe.skipIf(!hasLiveSupabase)("Live Supabase RLS isolation", () => {
       await admin.auth.admin.deleteUser(userAId);
       await admin.auth.admin.deleteUser(userBId);
     }
-  });
+  }, 15000);
 });
